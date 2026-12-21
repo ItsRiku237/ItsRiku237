@@ -175,7 +175,7 @@
       font-family="'JetBrains Mono', 'Segoe UI', Arial, sans-serif"
       font-size="38"
       font-weight="800">
-  1140
+  1148
 </text>
 
 <!-- Metric descriptor label -->
@@ -220,7 +220,7 @@
         font-size="10.5"
         font-weight="600"
         letter-spacing="0.5">
-    Oct 04, 2025 → Dec 20, 2026
+    Oct 04, 2025 → Dec 21, 2026
   </text>
 </g>
 
@@ -337,7 +337,7 @@
         font-family="'JetBrains Mono', 'Segoe UI', Arial, sans-serif"
         font-size="20"
         font-weight="800">
-    8
+    9
   </text>
 </g>
 
@@ -383,7 +383,7 @@
         font-size="10.5"
         font-weight="600"
         letter-spacing="0.5">
-    Dec 12 → Dec 19
+    Dec 12 → Dec 20
   </text>
 </g>
 
